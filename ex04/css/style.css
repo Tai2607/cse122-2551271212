@@ -1,0 +1,125 @@
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  padding: 32px 16px 48px;
+}
+
+/* Khung nội dung bài viết */
+.city-article {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề 2 dòng in hoa màu xanh da trời */
+.city-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.city-header h1 {
+  color: #1565C0;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+
+.city-header .title-main {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.city-header .title-sub {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* Ảnh thành phố rộng 100%, bo góc */
+.city-banner {
+  margin-bottom: 24px;
+}
+
+.city-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+}
+
+/* Nội dung bài viết */
+.city-content .dropcap {
+  font-size: 1.12rem;
+  line-height: 1.85;
+  text-align: justify;
+  margin-bottom: 22px;
+}
+
+.city-content .dropcap:last-child {
+  margin-bottom: 0;
+}
+
+/* Chữ cái đầu drop cap màu đỏ */
+.city-content .dropcap::first-letter {
+  float: left;
+  font-size: 3.5rem;
+  line-height: 0.85;
+  font-weight: 700;
+  color: #C62828;
+  padding: 4px 10px 0 0;
+}
+
+/* Thanh tiêu đề phụ nền xanh, chữ trắng, căn phải */
+.sub-banner {
+  background-color: #1565C0;
+  color: #FFFFFF;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: right;
+  padding: 10px 18px;
+  margin: 22px 0;
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 14px 36px;
+  }
+
+  .city-header .title-main {
+    font-size: 1.65rem;
+  }
+
+  .city-header .title-sub {
+    font-size: 1.1rem;
+  }
+
+  .city-content .dropcap {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .city-content .dropcap::first-letter {
+    font-size: 2.8rem;
+  }
+
+  .sub-banner {
+    font-size: 0.98rem;
+    padding: 8px 14px;
+  }
+}

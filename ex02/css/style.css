@@ -1,0 +1,105 @@
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+/* Khung quảng cáo tour nền vàng mù tạt */
+.tour-card {
+  width: 100%;
+  max-width: 960px;
+  background: linear-gradient(135deg, #C9A227 0%, #A8861B 100%);
+  color: #FFFFFF;
+  padding: 36px 40px 44px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* Tiêu đề trích dẫn */
+.tour-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.tour-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* Thân bài: chữ + ảnh nổi bên phải */
+.tour-body::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.tour-figure {
+  float: right;
+  width: 34%;
+  max-width: 300px;
+  margin: 0 0 16px 28px;
+}
+
+.tour-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: 4px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.tour-figure img:hover {
+  transform: scale(1.02);
+}
+
+/* Các đoạn văn căn đều hai bên */
+.tour-text p {
+  font-size: 1.12rem;
+  line-height: 1.78;
+  text-align: justify;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+}
+
+.tour-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive cho màn hình nhỏ (tablet/điện thoại) */
+@media (max-width: 720px) {
+  .tour-card {
+    padding: 24px 20px 30px;
+  }
+
+  .tour-header h1 {
+    font-size: 1.45rem;
+  }
+
+  .tour-figure {
+    float: none;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto 20px;
+  }
+
+  .tour-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+}

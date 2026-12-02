@@ -1,0 +1,144 @@
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+/* Khung trang công ty */
+.company-page {
+  width: 100%;
+  max-width: 820px;
+  padding: 16px 20px;
+}
+
+/* Tiêu đề công ty màu hồng đậm căn giữa */
+.company-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.company-header h1 {
+  color: #C2185B;
+  font-size: 2.15rem;
+  font-weight: 700;
+}
+
+/* Bố cục 2 cột bằng Flexbox */
+.company-layout {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 44px;
+}
+
+/* Cột trái: ảnh hoa hồng */
+.company-media {
+  flex: 0 0 240px;
+  text-align: center;
+}
+
+.company-media img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+
+/* Cột phải: nội dung */
+.company-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-section {
+  margin-bottom: 26px;
+}
+
+.section-badge {
+  display: inline-block;
+  background-color: #FFC0CB;
+  color: #111827;
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+  border-radius: 3px;
+}
+
+/* Danh sách bullet vuông và tròn rỗng */
+.company-info ul {
+  padding-left: 28px;
+}
+
+.company-info li {
+  font-size: 1.08rem;
+  line-height: 1.85;
+  margin-bottom: 4px;
+}
+
+.list-square {
+  list-style-type: square;
+}
+
+.list-circle {
+  list-style-type: circle;
+}
+
+/* Dòng bản quyền màu xanh, gạch chân */
+.company-footer {
+  margin-top: 28px;
+  text-align: right;
+}
+
+.company-footer a {
+  color: #0000EE;
+  text-decoration: underline;
+  font-size: 1.05rem;
+  transition: opacity 0.2s ease;
+}
+
+.company-footer a:hover {
+  opacity: 0.75;
+}
+
+/* Responsive cho màn hình điện thoại */
+@media (max-width: 680px) {
+  .company-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .company-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .company-media {
+    flex: none;
+    width: 180px;
+  }
+
+  .company-info {
+    width: 100%;
+  }
+
+  .company-footer {
+    text-align: center;
+  }
+}

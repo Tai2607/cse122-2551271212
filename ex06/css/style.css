@@ -1,0 +1,152 @@
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: #FAF5E8;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+/* Khung nội dung chính */
+.food-page {
+  width: 100%;
+  max-width: 960px;
+}
+
+/* Tiêu đề màu cam căn giữa */
+.food-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.food-header h1 {
+  color: #E65100;
+  font-size: 2.15rem;
+  font-weight: 700;
+}
+
+/* Bố cục 2 cột: ảnh trái + bảng phải bằng Flexbox */
+.food-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+/* Cột trái: ảnh minh hoạ */
+.food-illustration {
+  flex: 0 0 240px;
+  text-align: center;
+}
+
+.food-illustration img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+
+/* Vùng chứa bảng dữ liệu */
+.table-wrapper {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  border-radius: 4px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Bảng danh sách món ăn */
+.food-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+}
+
+.food-table thead th {
+  background-color: #E65100;
+  color: #FFFFFF;
+  font-size: 1.08rem;
+  font-weight: 700;
+  padding: 13px 16px;
+  text-align: left;
+}
+
+.food-table thead th.col-stt {
+  text-align: center;
+  width: 90px;
+}
+
+.food-table tbody td {
+  padding: 12px 16px;
+  font-size: 1.05rem;
+  border-bottom: 1px solid #E0D6C2;
+}
+
+.food-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.food-table tbody td.col-stt {
+  text-align: center;
+  width: 90px;
+  font-weight: 600;
+}
+
+/* Màu nền xen kẽ cho dòng dữ liệu */
+.food-table tbody tr:nth-child(odd) {
+  background-color: #FFFFFF;
+}
+
+.food-table tbody tr:nth-child(even) {
+  background-color: #FDF8EF;
+}
+
+.food-table tbody tr:hover {
+  background-color: #FFF0D9;
+  transition: background-color 0.2s ease;
+}
+
+/* Responsive cho màn hình điện thoại */
+@media (max-width: 720px) {
+  .food-header h1 {
+    font-size: 1.65rem;
+  }
+
+  .food-layout {
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .food-illustration {
+    flex: none;
+    width: 180px;
+  }
+
+  .table-wrapper {
+    width: 100%;
+  }
+
+  .food-table thead th,
+  .food-table tbody td {
+    padding: 10px 12px;
+    font-size: 0.98rem;
+  }
+
+  .food-table thead th.col-stt,
+  .food-table tbody td.col-stt {
+    width: 64px;
+  }
+}

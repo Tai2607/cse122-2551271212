@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 10 — Trang liên hệ (Biểu mẫu HTML)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="contact-card">
+    <header class="form-header">
+      <h1>Liên hệ với chúng tôi</h1>
+      <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+    </header>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="fullname">Họ và tên</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Nguyễn Văn An"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="an.nv@tlu.edu.vn"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Số điện thoại</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="0987 654 321"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="topic">Chủ đề</label>
+          <select id="topic" name="topic">
+            <option value="khoa-hoc" selected>Hỏi về khoá học</option>
+            <option value="bai-tap">Hỏi về lịch nộp bài tập</option>
+            <option value="ho-tro">Hỗ trợ kỹ thuật</option>
+            <option value="khac">Nội dung khác</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group form-full">
+        <label for="message">Nội dung</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          placeholder="Em muốn hỏi về lịch nộp bài tập môn Lập trình Web ạ."
+          required
+        ></textarea>
+      </div>
+
+      <div class="form-checkbox">
+        <input type="checkbox" id="agree" name="agree" checked>
+        <label for="agree">Tôi đồng ý nhận email phản hồi.</label>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-submit">Gửi liên hệ</button>
+        <button type="reset" class="btn btn-reset">Nhập lại</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
