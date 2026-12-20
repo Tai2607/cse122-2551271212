@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 13 — Đồng hồ số</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="clock-wrapper">
+    <section class="clock-display" aria-label="Đồng hồ số hiển thị giờ phút giây">
+      <img id="hour-tens" src="images/00.gif" alt="Chữ số hàng chục của giờ" class="digit-img" width="16" height="21">
+      <img id="hour-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của giờ" class="digit-img" width="16" height="21">
+      <img src="images/colon.gif" alt="Dấu hai chấm ngăn cách giờ và phút" class="colon-img" width="16" height="21">
+      <img id="minute-tens" src="images/00.gif" alt="Chữ số hàng chục của phút" class="digit-img" width="16" height="21">
+      <img id="minute-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của phút" class="digit-img" width="16" height="21">
+      <img src="images/colon.gif" alt="Dấu hai chấm ngăn cách phút và giây" class="colon-img" width="16" height="21">
+      <img id="second-tens" src="images/00.gif" alt="Chữ số hàng chục của giây" class="digit-img" width="16" height="21">
+      <img id="second-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của giây" class="digit-img" width="16" height="21">
+    </section>
+
+    <section class="greeting-box" aria-live="polite">
+      <h1 id="clock-greeting">Chào buổi sáng</h1>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
