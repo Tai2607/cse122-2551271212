@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20 — Hiệu ứng ảnh với CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="wave-filter">
+        <feTurbulence type="turbulence" baseFrequency="0.02 0.08" numOctaves="2" result="turbulence" />
+        <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="filter-app">
+    <section class="stage-card" aria-label="Khung hiển thị ảnh hiệu ứng">
+      <div class="image-stage" id="image-stage">
+        <img src="images/rose.gif" alt="Hoa hồng" id="rose-image" class="effect-gray" width="400" height="400">
+      </div>
+      <div class="stage-caption">Special For You</div>
+    </section>
+
+    <nav class="filter-toolbar" id="filter-toolbar" aria-label="Thanh chọn hiệu ứng CSS">
+      <button type="button" class="filter-btn is-active" data-effect="gray">Gray</button>
+      <button type="button" class="filter-btn" data-effect="xray">Xray</button>
+      <button type="button" class="filter-btn" data-effect="invert">Invert</button>
+      <button type="button" class="filter-btn" data-effect="fliph">FlipH</button>
+      <button type="button" class="filter-btn" data-effect="flipv">FlipV</button>
+      <button type="button" class="filter-btn" data-effect="glow">Glow</button>
+      <button type="button" class="filter-btn" data-effect="shadow">Shadow</button>
+      <button type="button" class="filter-btn" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" class="filter-btn" data-effect="drop-shadow">DropShadow</button>
+      <button type="button" class="filter-btn" data-effect="blur">Blur</button>
+      <button type="button" class="filter-btn" data-effect="wave">Wave</button>
+      <button type="button" class="filter-btn" data-effect="mask">Mask</button>
+      <button type="button" class="filter-btn" data-effect="alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
