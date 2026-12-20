@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 21 — Hệ thống bài tập Lập trình Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-layout">
+    <header class="site-banner">
+      <img src="images/logo.gif" alt="Logo Trung Tâm Tin học" class="banner-logo" width="96" height="96">
+      <h1>Hệ thống bài tập Lập trình Web</h1>
+    </header>
+
+    <nav class="left-sidebar" aria-label="Danh mục chuyên đề">
+      <ul class="sidebar-menu" id="sidebar-menu">
+        <li>
+          <button type="button" class="menu-item is-active" data-topic="html">Ngôn ngữ HTML</button>
+        </li>
+        <li>
+          <button type="button" class="menu-item" data-topic="js">Ngôn ngữ JavaScript</button>
+        </li>
+        <li>
+          <button type="button" class="menu-item" data-topic="objects">Các đối tượng trong JavaScript</button>
+        </li>
+        <li>
+          <button type="button" class="menu-item" data-topic="css">CSS và bố cục hiện đại</button>
+        </li>
+      </ul>
+    </nav>
+
+    <main class="main-content">
+      <h2 class="content-heading" id="content-heading">Bài tập HTML cơ bản</h2>
+
+      <nav class="sub-menu-box" aria-label="Bài tập con">
+        <ul class="sub-menu-list" id="sub-menu-list">
+          <li><button type="button" class="sub-link is-active" data-sub="0">Đảo chuỗi</button></li>
+          <li><button type="button" class="sub-link" data-sub="1">Phân tích chuỗi</button></li>
+          <li><button type="button" class="sub-link" data-sub="2">Tìm và thay thế</button></li>
+        </ul>
+      </nav>
+
+      <section class="exercise-box" id="exercise-box" aria-live="polite">
+        <p class="exercise-prompt">Thiết kế trang web có nội dung như sau:</p>
+        <div class="exercise-preview">
+          <p>Trung Tâm Tin học – ĐH KHTN</p>
+          <p>Chào mừng các bạn đến với ngôn ngữ HTML</p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="right-ads" aria-label="Quảng cáo">
+      <a href="#ad-1" class="ad-card">
+        <img src="images/ad-banner-01.gif" alt="Quảng cáo 1" width="130" height="180">
+      </a>
+      <a href="#ad-2" class="ad-card">
+        <img src="images/ad-banner-02.gif" alt="Quảng cáo 2" width="136" height="210">
+      </a>
+    </aside>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
