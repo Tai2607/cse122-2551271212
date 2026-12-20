@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 17 — Kiểm tra biểu mẫu bằng JavaScript</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="register-page">
+    <section class="register-card" aria-label="Biểu mẫu đăng ký tài khoản">
+      <header class="register-header">
+        <h1>Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <form id="register-form" class="register-form" novalidate>
+        <div class="form-group" id="group-fullname">
+          <label for="fullname">Họ và tên</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name">
+          <p class="feedback" id="feedback-fullname" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group" id="group-email">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Ví dụ: an.nv@example.com" autocomplete="email">
+          <p class="feedback" id="feedback-email" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group" id="group-password">
+          <label for="password">Mật khẩu</label>
+          <input type="password" id="password" name="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password">
+          <p class="feedback" id="feedback-password" aria-live="polite"></p>
+        </div>
+
+        <div class="form-group" id="group-confirm">
+          <label for="confirm-password">Xác nhận mật khẩu</label>
+          <input type="password" id="confirm-password" name="confirmPassword" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+          <p class="feedback" id="feedback-confirm" aria-live="polite"></p>
+        </div>
+
+        <button type="submit" class="btn-submit">Đăng ký</button>
+
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
