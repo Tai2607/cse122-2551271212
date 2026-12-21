@@ -279,3 +279,34 @@ textarea {
     scroll-behavior: auto !important;
   }
 }
+
+/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
+body {
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 480px) {
+  button,
+  a.btn,
+  a.plan-btn,
+  .nav-link,
+  .page-link {
+    min-height: 44px;
+  }
+}
+
+/* Định dạng gọn gàng khi in trang */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+  }
+
+  button,
+  nav,
+  .lightbox,
+  .filter-toolbar {
+    display: none !important;
+  }
+}
