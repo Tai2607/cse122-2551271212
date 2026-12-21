@@ -49,6 +49,14 @@ body {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
 }
 
+.landmark-figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-style: italic;
+  text-align: center;
+  color: var(--color-border-orange);
+}
+
 /* Tiêu đề vàng có bóng đổ */
 .landmark-title {
   color: var(--color-title-gold);
