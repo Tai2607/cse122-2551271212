@@ -1,0 +1,157 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #0b1120;
+  --color-shell-bg: #111827;
+  --color-screen-bg: #022c22;
+  --color-screen-result: #4ade80;
+  --color-screen-expr: #34d399;
+  --color-btn-num: #25313f;
+  --color-btn-num-text: #e5e7eb;
+  --color-btn-op: #0d6efd;
+  --color-btn-clear: #dc2626;
+  --color-btn-equal: #16a34a;
+  --color-white: #ffffff;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--color-page-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.calculator-page {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* Vỏ máy tính */
+.calculator {
+  background-color: var(--color-shell-bg);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Màn hình hiển thị */
+.calc-screen {
+  background-color: var(--color-screen-bg);
+  color: var(--color-screen-result);
+  border-radius: 12px;
+  padding: 18px 18px 16px;
+  margin-bottom: 18px;
+  text-align: right;
+  font-family: Consolas, "Courier New", monospace;
+  min-height: 104px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.calc-expression {
+  font-size: 1rem;
+  color: var(--color-screen-expr);
+  min-height: 22px;
+  word-break: break-all;
+}
+
+.calc-result {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-screen-result);
+  word-break: break-all;
+}
+
+/* Lưới phím 4x5 */
+.calc-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  height: 58px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-num {
+  background-color: var(--color-btn-num);
+  color: var(--color-btn-num-text);
+}
+
+.btn-op {
+  background-color: var(--color-btn-op);
+  color: var(--color-white);
+}
+
+.btn-clear {
+  background-color: var(--color-btn-clear);
+  color: var(--color-white);
+}
+
+.btn-equal {
+  background-color: var(--color-btn-equal);
+  color: var(--color-white);
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+/* Responsive trên màn hình rất nhỏ */
+@media (max-width: 380px) {
+  .calculator {
+    padding: 14px;
+  }
+
+  .calc-keypad {
+    gap: 8px;
+  }
+
+  .btn {
+    height: 50px;
+    font-size: 1.15rem;
+  }
+
+  .calc-result {
+    font-size: 2rem;
+  }
+}
