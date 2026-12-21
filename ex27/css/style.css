@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+:root {
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --card-radius: 10px;
+  --spot-img-height: 180px;
+  --modal-img-height: 220px;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.spot-card {
+  overflow: hidden;
+  border-radius: var(--card-radius);
+}
+
+.spot-img {
+  height: var(--spot-img-height);
+  object-fit: cover;
+}
+
+.modal-spot-img {
+  width: 100%;
+  height: var(--modal-img-height);
+  object-fit: cover;
+}
