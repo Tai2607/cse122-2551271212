@@ -29,6 +29,13 @@ body {
   border-radius: 10px;
 }
 
+.nav-pills .nav-link:focus-visible,
+.carousel-control-prev:focus-visible,
+.carousel-control-next:focus-visible {
+  outline: 3px solid rgba(13, 110, 253, 0.5);
+  outline-offset: 2px;
+}
+
 @media (max-width: 576px) {
   .slide-img {
     height: var(--slide-height-mobile);
