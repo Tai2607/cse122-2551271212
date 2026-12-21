@@ -2,7 +2,7 @@
 
 :root {
   --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
-  --card-img-height: 210px;
+  --card-img-height: 180px;
   --hover-shadow: 0 0.75rem 1.5rem rgba(13, 110, 253, 0.14);
 }
 
@@ -17,21 +17,21 @@ body {
 
 .travel-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--hover-shadow) !important;
+  box-shadow: var(--hover-shadow);
 }
 
-.travel-card-img {
+.card-img-top {
   height: var(--card-img-height);
   object-fit: cover;
 }
 
 .nav-link:focus-visible,
-.btn:focus-visible {
+.btn-outline:focus-visible,
+.navbar-toggler:focus-visible {
   outline: 3px solid rgba(13, 110, 253, 0.45);
   outline-offset: 2px;
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của hệ điều hành */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
