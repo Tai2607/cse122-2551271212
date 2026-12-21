@@ -1,3 +1,8 @@
+/**
+ * EX22 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const STORAGE_KEY = "cse122_ex22_theme";
 const themeToggle = document.getElementById("theme-toggle");
 const statusText = document.getElementById("status-text");
