@@ -1,0 +1,40 @@
+@charset "UTF-8";
+
+:root {
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --container-max-width: 960px;
+  --slide-height: 340px;
+  --slide-height-mobile: 230px;
+  --caption-overlay: rgba(15, 23, 42, 0.56);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.destination-container {
+  max-width: var(--container-max-width);
+}
+
+.slide-img {
+  height: var(--slide-height);
+  object-fit: cover;
+}
+
+.caption-box {
+  display: inline-block;
+  background-color: var(--caption-overlay);
+  backdrop-filter: blur(4px);
+  padding: 10px 22px;
+  border-radius: 10px;
+}
+
+@media (max-width: 576px) {
+  .slide-img {
+    height: var(--slide-height-mobile);
+  }
+
+  .caption-box {
+    padding: 8px 14px;
+  }
+}
