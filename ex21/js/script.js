@@ -1,3 +1,8 @@
+/**
+ * EX21 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const TOPICS = {
   html: {
     heading: "Bài tập HTML cơ bản",
