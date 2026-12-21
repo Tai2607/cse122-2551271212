@@ -1,0 +1,21 @@
+@charset "UTF-8";
+
+:root {
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --container-max-width: 960px;
+  --cell-padding-y: 0.85rem;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.students-container {
+  max-width: var(--container-max-width);
+}
+
+.table td,
+.table th {
+  padding-top: var(--cell-padding-y);
+  padding-bottom: var(--cell-padding-y);
+}
