@@ -1,0 +1,110 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-white: #ffffff;
+  --color-box-bg: #fffdfa;
+  --color-text: #1f2937;
+  --color-title-gold: #c9a227;
+  --color-border-orange: #e07b00;
+  --color-highlight-red: #c62828;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: var(--color-white);
+  color: var(--color-text);
+  line-height: 1.8;
+  padding: 40px 24px 56px;
+}
+
+.landmark-page {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+/* Bố cục 2 cột: ảnh trái ~300px, nội dung phải */
+.landmark-layout {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.landmark-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+}
+
+/* Tiêu đề vàng có bóng đổ */
+.landmark-title {
+  color: var(--color-title-gold);
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.18);
+  line-height: 1.25;
+}
+
+/* Khối nội dung viền nét đứt màu cam */
+.landmark-box {
+  border: 2px dashed var(--color-border-orange);
+  border-radius: 10px;
+  padding: 24px 28px;
+  background-color: var(--color-box-bg);
+}
+
+.landmark-box p {
+  font-size: 1.06rem;
+  text-align: justify;
+  margin-bottom: 18px;
+}
+
+.landmark-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Các từ nhấn mạnh màu đỏ in đậm */
+.highlight {
+  color: var(--color-highlight-red);
+  font-weight: 700;
+}
+
+/* Responsive trên tablet & điện thoại */
+@media (max-width: 780px) {
+  body {
+    padding: 24px 16px 40px;
+  }
+
+  .landmark-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .landmark-media {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  .landmark-title {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+
+  .landmark-box {
+    padding: 18px 18px;
+  }
+}
