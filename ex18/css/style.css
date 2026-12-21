@@ -1,0 +1,169 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #fffdf8;
+  --color-text: #1f2937;
+  --color-primary-orange: #e65100;
+  --color-primary-green: #2e7d32;
+  --color-box-bg: #f4fbf4;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  line-height: 1.75;
+  padding: 36px 20px 48px;
+}
+
+.article-wrapper {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.article-card {
+  background-color: var(--color-page-bg);
+}
+
+/* Tiêu đề màu cam cỡ lớn */
+.article-header {
+  margin-bottom: 20px;
+}
+
+.article-header h1 {
+  color: var(--color-primary-orange);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.article-subtitle {
+  color: var(--color-primary-orange);
+  font-size: 1.2rem;
+}
+
+/* Bố cục chữ + ảnh nổi bên phải */
+.article-content {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 30px;
+}
+
+.article-text {
+  order: 1;
+}
+
+.article-figure {
+  order: 2;
+}
+
+.article-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.article-text p {
+  font-size: 1.06rem;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+.article-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Drop cap màu cam cho chữ cái đầu */
+.lead-paragraph::first-letter {
+  float: left;
+  color: var(--color-primary-orange);
+  font-size: 3.6rem;
+  font-weight: 700;
+  line-height: 0.85;
+  padding-right: 10px;
+  padding-top: 4px;
+}
+
+/* Khối Hương vị miền Nam viền xanh, danh sách 2 cột */
+.flavor-box {
+  background-color: var(--color-box-bg);
+  border: 2px solid var(--color-primary-green);
+  border-radius: 12px;
+  padding: 20px 26px 22px;
+}
+
+.flavor-box h2 {
+  color: var(--color-primary-green);
+  font-style: italic;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.flavor-list {
+  list-style: none;
+  columns: 2;
+  column-gap: 36px;
+}
+
+.flavor-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  font-size: 1.02rem;
+  break-inside: avoid;
+}
+
+.flavor-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 10px;
+  height: 10px;
+  background-image: url("../images/icon_list_c.gif");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Responsive trên tablet & điện thoại */
+@media (max-width: 760px) {
+  .article-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .article-figure {
+    order: 1;
+    max-width: 360px;
+  }
+
+  .article-text {
+    order: 2;
+  }
+
+  .flavor-list {
+    columns: 1;
+  }
+
+  .article-header h1 {
+    font-size: 2rem;
+  }
+}
