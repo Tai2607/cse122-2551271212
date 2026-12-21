@@ -2,17 +2,16 @@
 
 :root {
   --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
-  --container-max-width: 960px;
-  --slide-height: 340px;
-  --slide-height-mobile: 230px;
-  --caption-overlay: rgba(15, 23, 42, 0.56);
+  --container-max-width: 900px;
+  --slide-height: 360px;
+  --slide-height-mobile: 240px;
 }
 
 body {
   font-family: var(--font-sans);
 }
 
-.destination-container {
+.container {
   max-width: var(--container-max-width);
 }
 
@@ -21,17 +20,8 @@ body {
   object-fit: cover;
 }
 
-.caption-box {
-  display: inline-block;
-  background-color: var(--caption-overlay);
-  backdrop-filter: blur(4px);
-  padding: 10px 22px;
-  border-radius: 10px;
-}
-
 .nav-pills .nav-link:focus-visible,
-.carousel-control-prev:focus-visible,
-.carousel-control-next:focus-visible {
+.carousel-overlay-controls button:focus-visible {
   outline: 3px solid rgba(13, 110, 253, 0.5);
   outline-offset: 2px;
 }
@@ -40,13 +30,8 @@ body {
   .slide-img {
     height: var(--slide-height-mobile);
   }
-
-  .caption-box {
-    padding: 8px 14px;
-  }
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của hệ điều hành */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
