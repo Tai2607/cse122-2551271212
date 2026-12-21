@@ -1,96 +1,87 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" data-bs-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Biểu mẫu đăng ký tham gia CLB Lập trình Web xây dựng với Bootstrap 5 và kiểm tra hợp lệ.">
-  <title>Bài 26 — Form đăng ký CLB Lập trình Web (Bootstrap 5)</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <meta name="description" content="Biểu mẫu đăng ký Câu lạc bộ Lập trình Web xây dựng với Bootstrap 6, lưới biểu mẫu và phản hồi bằng JavaScript.">
+  <title>Bài 26 — Form đăng ký CLB Lập trình Web (Bootstrap 6)</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-light min-vh-100 d-flex align-items-center py-4">
+<body class="bg-1 py-7 min-vh-100">
   <main class="container">
-    <section class="card shadow border-0 mx-auto club-form-card">
-      <header class="card-header bg-success text-white text-center py-3">
-        <h1 class="h4 fw-bold mb-0">Đăng ký tham gia CLB Lập trình Web</h1>
+    <section class="card club-card shadow-sm mx-auto" aria-label="Biểu mẫu đăng ký Câu lạc bộ Lập trình Web">
+      <header class="card-header bg-success fg-contrast-success fw-bold fs-lg">
+        Đăng ký Câu lạc bộ Lập trình Web
       </header>
 
-      <div class="card-body p-4">
-        <form id="club-form" class="row g-3 needs-validation" novalidate>
-          <div class="col-md-6">
-            <label for="full-name" class="form-label fw-medium">Họ và tên</label>
-            <input type="text" class="form-control" id="full-name" placeholder="Nguyễn Văn A" required>
-            <div class="invalid-feedback">Vui lòng nhập họ và tên.</div>
+      <div class="card-body p-7">
+        <form id="frmClb" class="row g-5" data-bs-validate>
+          <div class="md:col-6 form-field">
+            <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
+            <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" required>
           </div>
 
-          <div class="col-md-6">
-            <label for="student-id" class="form-label fw-medium">Mã sinh viên</label>
-            <input type="text" class="form-control" id="student-id" placeholder="22xxxxxx" required>
-            <div class="invalid-feedback">Vui lòng nhập mã sinh viên.</div>
+          <div class="md:col-6 form-field">
+            <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
+            <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" required>
           </div>
 
-          <div class="col-md-6">
-            <label for="email" class="form-label fw-medium">Email</label>
-            <input type="email" class="form-control" id="email" placeholder="sv@tlu.edu.vn" required>
-            <div class="invalid-feedback">Vui lòng nhập email hợp lệ.</div>
+          <div class="md:col-6 form-field">
+            <label for="email" class="form-label fw-semibold">Email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" required>
           </div>
 
-          <div class="col-md-6">
-            <label for="phone" class="form-label fw-medium">Số điện thoại</label>
-            <input type="tel" class="form-control" id="phone" placeholder="09xxxxxxxx" pattern="0[0-9]{9,10}" required>
-            <div class="invalid-feedback">Vui lòng nhập số điện thoại 10–11 chữ số bắt đầu bằng 0.</div>
-          </div>
-
-          <div class="col-12">
-            <span class="form-label d-block fw-medium">Trình độ</span>
-            <div class="form-check form-check-inline">
-              <input class="form-check-input" type="radio" name="level" id="level-basic" value="Cơ bản" checked required>
-              <label class="form-check-label" for="level-basic">Cơ bản</label>
-            </div>
-            <div class="form-check form-check-inline">
-              <input class="form-check-input" type="radio" name="level" id="level-good" value="Khá">
-              <label class="form-check-label" for="level-good">Khá</label>
-            </div>
-            <div class="form-check form-check-inline">
-              <input class="form-check-input" type="radio" name="level" id="level-excellent" value="Tốt">
-              <label class="form-check-label" for="level-excellent">Tốt</label>
-            </div>
-          </div>
-
-          <div class="col-12">
-            <label for="class-select" class="form-label fw-medium">Chọn lớp</label>
-            <select class="form-select" id="class-select" required>
-              <option value="67CNTT1" selected>67CNTT1</option>
-              <option value="67CNTT2">67CNTT2</option>
-              <option value="67KTPM1">67KTPM1</option>
-              <option value="67KTPM2">67KTPM2</option>
-              <option value="67HTTT1">67HTTT1</option>
+          <div class="md:col-6 form-field">
+            <label for="lop" class="form-label fw-semibold">Lớp</label>
+            <select id="lop" name="lop" class="form-control" required>
+              <option value="64KTPM1" selected>64KTPM1</option>
+              <option value="64KTPM2">64KTPM2</option>
+              <option value="64CNTT1">64CNTT1</option>
+              <option value="64HTTT1">64HTTT1</option>
             </select>
-            <div class="invalid-feedback">Vui lòng chọn lớp học.</div>
           </div>
 
-          <div class="col-12">
-            <div class="form-check">
-              <input class="form-check-input" type="checkbox" id="commitment" checked required>
-              <label class="form-check-label" for="commitment">
-                Tôi cam kết tự làm bài và quay video OBS
-              </label>
-              <div class="invalid-feedback">Bạn cần đồng ý cam kết trước khi đăng ký.</div>
+          <div class="col-12 form-group">
+            <span class="form-label fw-semibold d-block">Kỹ năng yêu thích</span>
+            <div class="d-flex flex-wrap gap-7">
+              <div class="form-field">
+                <input type="radio" id="kn-html" name="kn" value="HTML5 / CSS3" class="radio" checked required>
+                <label for="kn-html">HTML5 / CSS3</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" id="kn-js" name="kn" value="JavaScript" class="radio">
+                <label for="kn-js">JavaScript</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" id="kn-bs6" name="kn" value="Bootstrap 6" class="radio">
+                <label for="kn-bs6">Bootstrap 6</label>
+              </div>
             </div>
           </div>
 
-          <div class="col-12 d-grid d-sm-flex justify-content-sm-end gap-2 pt-2">
-            <button type="reset" class="btn btn-outline-secondary px-4">Nhập lại</button>
-            <button type="submit" class="btn btn-success px-4">Đăng ký</button>
+          <div class="col-12 form-field">
+            <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
+            <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+          </div>
+
+          <div class="col-12 form-field">
+            <input type="checkbox" id="camKet" name="camKet" class="check" checked required>
+            <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+          </div>
+
+          <div class="col-12 text-end">
+            <button type="reset" class="btn-solid theme-secondary me-3">Nhập lại</button>
+            <button type="submit" class="btn-solid theme-success">Đăng ký ngay</button>
           </div>
         </form>
 
-        <div id="submit-alert" class="alert alert-success mt-3 mb-0 d-none" role="alert"></div>
+        <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
       </div>
     </section>
   </main>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
