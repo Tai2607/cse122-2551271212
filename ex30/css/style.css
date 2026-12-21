@@ -4,33 +4,20 @@
   --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
   --sidebar-width: 230px;
   --color-primary: #0d6efd;
-  --color-white: #ffffff;
-  --color-nav-hover: rgba(255, 255, 255, 0.08);
-  --progress-height: 7px;
+  --progress-height: 6px;
 }
 
 body {
   font-family: var(--font-sans);
 }
 
-.dashboard-sidebar {
+.sidebar {
   width: var(--sidebar-width);
   flex-shrink: 0;
 }
 
-.dashboard-sidebar .nav-link:hover {
-  color: var(--color-white) !important;
-  background-color: var(--color-nav-hover);
-}
-
-.dashboard-sidebar .nav-link.active {
-  background-color: var(--color-primary);
-  color: var(--color-white) !important;
-}
-
 .stat-progress {
   height: var(--progress-height);
-  border-radius: 999px;
 }
 
 .progress-bar-80 {
@@ -49,19 +36,18 @@ body {
   width: 78%;
 }
 
-@media (max-width: 767.98px) {
-  .dashboard-sidebar {
-    width: 100%;
-  }
-}
-
-.dashboard-sidebar .nav-link:focus-visible,
-#btn-export:focus-visible {
+.sidebar .nav-link:focus-visible,
+#btn-add-task:focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 2px;
 }
 
-/* Tôn trọng tùy chọn giảm chuyển động của hệ điều hành */
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
