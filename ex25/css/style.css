@@ -24,3 +24,9 @@ body {
   height: var(--card-img-height);
   object-fit: cover;
 }
+
+.nav-link:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid rgba(13, 110, 253, 0.45);
+  outline-offset: 2px;
+}
