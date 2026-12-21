@@ -1,27 +1,13 @@
-const spotModal = document.getElementById("spotModal");
-const modalTitle = document.getElementById("spotModalLabel");
-const modalImage = document.getElementById("modalSpotImage");
-const modalDuration = document.getElementById("modalSpotDuration");
-const modalDesc = document.getElementById("modalSpotDesc");
-const bookingMessage = document.getElementById("bookingMessage");
-const btnBookNow = document.getElementById("btnBookNow");
+const dialogEl = document.getElementById("md");
+const mdTitle = document.getElementById("mdTitle");
+const mdBody = document.getElementById("mdBody");
 
-let currentSpotTitle = "";
+if (dialogEl && mdTitle && mdBody) {
+  dialogEl.addEventListener("show.bs.dialog", (event) => {
+    const triggerBtn = event.relatedTarget;
+    if (!triggerBtn) return;
 
-spotModal.addEventListener("show.bs.modal", (event) => {
-  const triggerBtn = event.relatedTarget;
-  if (!triggerBtn) return;
-
-  currentSpotTitle = triggerBtn.dataset.title || "Chi tiết địa danh";
-  modalTitle.textContent = currentSpotTitle;
-  modalImage.src = triggerBtn.dataset.image || "";
-  modalImage.alt = currentSpotTitle;
-  modalDuration.textContent = triggerBtn.dataset.duration || "";
-  modalDesc.textContent = triggerBtn.dataset.desc || "";
-  bookingMessage.classList.add("d-none");
-});
-
-btnBookNow.addEventListener("click", () => {
-  bookingMessage.textContent = `Đã ghi nhận yêu cầu đặt tour: ${currentSpotTitle}!`;
-  bookingMessage.classList.remove("d-none");
-});
+    mdTitle.textContent = triggerBtn.dataset.title || "Chi tiết địa danh";
+    mdBody.textContent = triggerBtn.dataset.info || "";
+  });
+}
