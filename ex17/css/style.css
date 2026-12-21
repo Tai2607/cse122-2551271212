@@ -1,0 +1,196 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #fff7ed;
+  --color-white: #ffffff;
+  --color-text-dark: #0f172a;
+  --color-text: #1e293b;
+  --color-label: #334155;
+  --color-text-muted: #64748b;
+  --color-primary: #c2410c;
+  --color-primary-hover: #9a3412;
+  --color-card-border: #fed7aa;
+  --color-input-border: #cbd5e1;
+  --color-valid: #16a34a;
+  --color-valid-dark: #15803d;
+  --color-valid-bg: #f0fdf4;
+  --color-valid-border: #86efac;
+  --color-invalid: #dc2626;
+  --color-invalid-dark: #b91c1c;
+  --color-invalid-bg: #fef2f2;
+  --color-invalid-border: #fecaca;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.register-page {
+  width: 100%;
+  max-width: 540px;
+}
+
+/* Thẻ form chính */
+.register-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-card-border);
+  border-radius: 14px;
+  padding: 28px 28px 26px;
+  box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+.register-header {
+  margin-bottom: 22px;
+}
+
+.register-header h1 {
+  color: var(--color-primary);
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.register-header p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-label);
+  margin-bottom: 7px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  font-size: 0.98rem;
+  color: var(--color-text-dark);
+  background-color: var(--color-white);
+  border: 1.5px solid var(--color-input-border);
+  border-radius: 8px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.14);
+}
+
+/* Trạng thái hợp lệ */
+.form-group.is-valid input {
+  border-color: var(--color-valid);
+  background-color: var(--color-white);
+}
+
+.form-group.is-valid input:focus {
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+}
+
+.form-group.is-valid .feedback {
+  color: var(--color-valid);
+}
+
+/* Trạng thái lỗi */
+.form-group.is-invalid input {
+  border-color: var(--color-invalid);
+  background-color: var(--color-invalid-bg);
+}
+
+.form-group.is-invalid input:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+}
+
+.form-group.is-invalid .feedback {
+  color: var(--color-invalid);
+}
+
+.feedback {
+  min-height: 20px;
+  margin-top: 6px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.btn-submit {
+  width: 100%;
+  height: 46px;
+  margin-top: 6px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.form-status {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.94rem;
+  font-weight: 500;
+  display: none;
+}
+
+.form-status.is-success {
+  display: block;
+  background-color: var(--color-valid-bg);
+  border: 1px solid var(--color-valid-border);
+  color: var(--color-valid-dark);
+}
+
+.form-status.is-error {
+  display: block;
+  background-color: var(--color-invalid-bg);
+  border: 1px solid var(--color-invalid-border);
+  color: var(--color-invalid-dark);
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 22px 18px;
+  }
+
+  .register-header h1 {
+    font-size: 1.45rem;
+  }
+}
