@@ -1,3 +1,8 @@
+/**
+ * EX13 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const digitElements = {
   hourTens: document.getElementById("hour-tens"),
   hourOnes: document.getElementById("hour-ones"),
