@@ -7,7 +7,7 @@ Repository lưu trữ trọn bộ **30 bài tập thực hành môn Lập trình
 - **Chương 1 (`ex01` – `ex11`):** HTML5 cơ bản, thẻ ngữ nghĩa, danh sách, bảng, biểu mẫu và CSS3 cơ bản.
 - **Chương 2 (`ex12` – `ex17`):** JavaScript cơ bản, đối tượng `Date`, sự kiện DOM, thao tác mảng/chuỗi và kiểm tra biểu mẫu bằng RegExp.
 - **Chương 3 (`ex18` – `ex24`):** CSS3 nâng cao, CSS Variables (`:root`), CSS Filter/Transform, bố cục Grid 4 vùng, hiệu ứng Hover và bảng giá Pricing.
-- **Chương 4 (`ex25` – `ex30`):** Xây dựng giao diện đáp ứng (Responsive) với Bootstrap 5 (Navbar, Grid, Form Validation, Card, Modal, Accordion, Carousel, Tabs, Table Pagination, Dashboard).
+- **Chương 4 (`ex25` – `ex30`):** Xây dựng giao diện đáp ứng (Responsive) với Bootstrap 6 (`6.0.0-alpha.2`: Navbar Drawer, Grid 12 cột, Form Validation, Card, Dialog, Accordion `<details>`, Carousel scroll-snap, Tabs, Table Pagination, Admin Dashboard).
 
 Mọi bài tập đều tuân thủ:
 - Thẻ ngữ nghĩa HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<figure>`, `<figcaption>`, `<footer>`).
@@ -35,7 +35,7 @@ cse122-2551271212/
 │   └── images/           # (nếu bài có sử dụng hình ảnh)
 ├── ...
 ├── ex18/ ... ex24/       # Chương 3 — CSS3 Nâng Cao
-└── ex25/ ... ex30/       # Chương 4 — Bootstrap 5
+└── ex25/ ... ex30/       # Chương 4 — Bootstrap 6
 ```
 
 ## 3. Cách sử dụng
@@ -48,7 +48,7 @@ cse122-2551271212/
 2. Mở bất kỳ bài tập nào bằng cách:
    - Mở trực tiếp tệp `exNN/index.html` bằng trình duyệt (Chrome, Edge, Firefox, Cốc Cốc), **hoặc**
    - Mở thư mục bằng **VS Code** và chạy tiện ích **Live Server** trên tệp `exNN/index.html`.
-3. Lưu ý: Các bài Chương 4 (`ex25` – `ex30`) nạp Bootstrap 5.3.3 qua CDN nên cần kết nối Internet để hiển thị đầy đủ thành phần Bootstrap.
+3. Lưu ý: Các bài Chương 4 (`ex25` – `ex30`) nạp Bootstrap 6 (`6.0.0-alpha.2`) qua CDN nên cần kết nối Internet để hiển thị đầy đủ thành phần Bootstrap.
 
 ## 4. Danh sách 30 bài tập
 
@@ -88,15 +88,15 @@ cse122-2551271212/
 | 23 | `ex23/` | Thư viện ảnh hiệu ứng Hover | `transform: scale(1.12)`, lớp phủ gradient đen mờ |
 | 24 | `ex24/` | Bảng giá 3 gói khoá học (Pricing) | CSS Grid 3 cột, làm nổi bật gói `.hot` |
 
-### Chương 4 — Bootstrap 5 (`ex25` – `ex30`)
+### Chương 4 — Bootstrap 6 (`ex25` – `ex30`)
 | Bài | Thư mục | Nội dung | Công nghệ chính |
 | :-: | :--- | :--- | :--- |
-| 25 | `ex25/` | Trang du lịch CSE.TLU Travel | Navbar responsive, Hero, Card Grid `col-md-4` |
-| 26 | `ex26/` | Form đăng ký CLB Lập trình Web | Card `bg-success`, `row g-3`, Bootstrap validation |
-| 27 | `ex27/` | Danh lam thắng cảnh | Card `h-100`, Modal động, Accordion `data-bs-parent` |
-| 28 | `ex28/` | Khám phá điểm đến | Carousel tự chạy 3 slide, `nav-pills` + `tab-content` |
-| 29 | `ex29/` | Bảng dữ liệu sinh viên & Phân trang | `table-responsive`, `badge`, phân trang động 3 trang |
-| 30 | `ex30/` | Bảng điều khiển (Admin Dashboard) | Sidebar tối, 4 thẻ thống kê `progress-bar`, tiến độ chương |
+| 25 | `ex25/` | Trang du lịch CSE.TLU Travel | Bootstrap 6 Navbar Drawer (`lg:navbar-expand`), Hero, Grid `md:col-4` |
+| 26 | `ex26/` | Form đăng ký CLB Lập trình Web | Bootstrap 6 `.form-field`, `.radio`, `.check`, `.alert.theme-success` |
+| 27 | `ex27/` | Danh lam thắng cảnh | Bootstrap 6 Card, native `<dialog>` & Accordion `<details>` |
+| 28 | `ex28/` | Khám phá điểm đến | Bootstrap 6 Carousel overlay (`scroll-snap`) & Nav Pills Tabs |
+| 29 | `ex29/` | Bảng kết quả học tập & Phân trang | Bootstrap 6 `table-responsive`, `data-bs-theme="dark"`, `.badge.theme-*`, phân trang |
+| 30 | `ex30/` | Bảng điều khiển quản trị Admin Dashboard | Bootstrap 6 Sidebar (`bg-inverse`), 4 Stat Cards `progress-bar`, List Group |
 
 ## 5. Minh hoạ & Kiểm thử
 
