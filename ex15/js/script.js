@@ -1,3 +1,8 @@
+/**
+ * EX15 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const expressionEl = document.getElementById("calc-expression");
 const resultEl = document.getElementById("calc-result");
 const keypad = document.getElementById("calc-keypad");
