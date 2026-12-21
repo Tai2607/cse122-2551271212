@@ -1,3 +1,8 @@
+/**
+ * EX17 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const form = document.getElementById("register-form");
 const fullnameInput = document.getElementById("fullname");
 const emailInput = document.getElementById("email");
