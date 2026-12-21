@@ -1,0 +1,175 @@
+@charset "UTF-8";
+
+/* Khai báo biến màu cho chế độ Sáng (mặc định) */
+:root {
+  --nen: #f8fafc;
+  --chu: #0f172a;
+  --chu-phu: #475569;
+  --the: #ffffff;
+  --vien: #cbd5e1;
+  --nhan: #2563eb;
+  --nut-nen: #2563eb;
+  --ma-nen: rgba(37, 99, 235, 0.08);
+}
+
+/* Ghi đè biến màu khi bật chế độ Tối bằng class .toi */
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --chu-phu: #94a3b8;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --nut-nen: #60a5fa;
+  --ma-nen: rgba(96, 165, 250, 0.14);
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--nen);
+  color: var(--chu);
+  min-height: 100vh;
+  padding: 40px 20px 56px;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.theme-wrapper {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Thanh tiêu đề + nút gạt */
+.theme-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.theme-header h1 {
+  color: var(--chu);
+  font-size: 2rem;
+  font-weight: 700;
+  transition: color 0.35s ease;
+}
+
+/* Nút gạt Toggle Switch */
+.theme-switch {
+  position: relative;
+  display: inline-block;
+  width: 64px;
+  height: 34px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.theme-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch-slider {
+  position: absolute;
+  inset: 0;
+  background-color: #cbd5e1;
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+.switch-slider::before {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  left: 4px;
+  top: 4px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.theme-switch input:checked + .switch-slider {
+  background-color: var(--nut-nen);
+}
+
+.theme-switch input:checked + .switch-slider::before {
+  transform: translateX(30px);
+}
+
+.theme-switch input:focus-visible + .switch-slider {
+  outline: 2px solid var(--nhan);
+  outline-offset: 3px;
+}
+
+/* Các thẻ thông tin */
+.cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.info-card {
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 12px;
+  padding: 22px 24px;
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.info-card h2 {
+  color: var(--nhan);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  transition: color 0.35s ease;
+}
+
+.info-card p {
+  color: var(--chu);
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: color 0.35s ease;
+}
+
+.info-card code {
+  font-family: Consolas, "Courier New", monospace;
+  background-color: var(--ma-nen);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 0.94em;
+}
+
+/* Dòng trạng thái cuối trang */
+.theme-status {
+  margin-top: 22px;
+  color: var(--chu-phu);
+  font-size: 0.96rem;
+  transition: color 0.35s ease;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 26px 14px 40px;
+  }
+
+  .theme-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .info-card {
+    padding: 18px 16px;
+  }
+}
