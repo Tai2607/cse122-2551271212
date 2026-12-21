@@ -1,3 +1,8 @@
+/**
+ * EX16 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const STORAGE_KEY = "cse122_ex16_todos";
 
 const DEFAULT_TODOS = [
