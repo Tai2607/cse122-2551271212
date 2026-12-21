@@ -1,12 +1,9 @@
-const WEEKDAYS = [
-  "Chủ nhật",
-  "Thứ hai",
-  "Thứ ba",
-  "Thứ tư",
-  "Thứ năm",
-  "Thứ sáu",
-  "Thứ bảy",
-];
+const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
+
+function formatVietnameseWeekday(dateObj) {
+  const raw = weekdayFormatter.format(dateObj);
+  return raw.charAt(0).toUpperCase() + raw.slice(1);
+}
 
 const displayYear = document.getElementById("display-year");
 const displayMonth = document.getElementById("display-month");
@@ -21,10 +18,10 @@ const inputYear = document.getElementById("input-year");
 const dateForm = document.getElementById("date-form");
 
 function getSessionGreeting(hour) {
-  if (hour >= 5 && hour < 12) {
+  if (hour < 12) {
     return "Chào buổi sáng!";
   }
-  if (hour >= 12 && hour < 18) {
+  if (hour < 18) {
     return "Chào buổi chiều!";
   }
   return "Chào buổi tối!";
@@ -52,7 +49,7 @@ function renderCalendar(day, month, year) {
   displayYear.textContent = String(dateObj.getFullYear());
   displayMonth.textContent = `Tháng ${dateObj.getMonth() + 1}`;
   displayDay.textContent = String(dateObj.getDate());
-  displayWeekday.textContent = WEEKDAYS[dateObj.getDay()];
+  displayWeekday.textContent = formatVietnameseWeekday(dateObj);
   greetingText.textContent = getSessionGreeting(now.getHours());
   formError.textContent = "";
 }
