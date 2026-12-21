@@ -163,6 +163,11 @@ body {
   background-color: var(--color-border);
 }
 
+.plan-btn:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
 .plan-btn-primary {
   background-color: var(--color-primary);
   color: var(--color-white);
