@@ -1,0 +1,95 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #f3f4f6;
+  --color-clock-bg: #000000;
+  --color-white: #ffffff;
+  --color-red: #c62828;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Cambria, "Times New Roman", serif;
+  background-color: var(--color-page-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.clock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Khung đồng hồ nền đen */
+.clock-display {
+  width: 100%;
+  background-color: var(--color-clock-bg);
+  border-radius: 14px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.digit-img,
+.colon-img {
+  height: 52px;
+  width: auto;
+  display: block;
+  user-select: none;
+}
+
+/* Hộp lời chào nền trắng, chữ đỏ */
+.greeting-box {
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: 22px 44px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+  text-align: center;
+}
+
+.greeting-box h1 {
+  color: var(--color-red);
+  font-size: 2.4rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+
+/* Responsive trên điện thoại */
+@media (max-width: 480px) {
+  .clock-display {
+    padding: 18px 14px;
+    gap: 5px;
+  }
+
+  .digit-img,
+  .colon-img {
+    height: 40px;
+  }
+
+  .greeting-box {
+    padding: 18px 28px;
+  }
+
+  .greeting-box h1 {
+    font-size: 1.85rem;
+  }
+}
