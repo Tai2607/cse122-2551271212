@@ -1,3 +1,8 @@
+/**
+ * EX20 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const toolbar = document.getElementById("filter-toolbar");
 const roseImage = document.getElementById("rose-image");
 
