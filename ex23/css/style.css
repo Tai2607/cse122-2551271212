@@ -92,9 +92,15 @@ body {
   transform: scale(1.12);
 }
 
-.hover-card:hover .hover-overlay {
+.hover-card:hover .hover-overlay,
+.hover-card:focus-within .hover-overlay {
   opacity: 1;
   transform: translateY(0);
+}
+
+.hover-card:focus-within {
+  outline: 3px solid var(--color-text-dark);
+  outline-offset: 3px;
 }
 
 /* Responsive: 2 cột trên tablet */
