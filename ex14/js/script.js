@@ -1,3 +1,8 @@
+/**
+ * EX14 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const wonderCards = document.querySelectorAll(".wonder-card");
 const lightbox = document.getElementById("lightbox");
 const lightboxClose = document.getElementById("lightbox-close");
