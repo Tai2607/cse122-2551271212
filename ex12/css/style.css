@@ -1,0 +1,204 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #f4f6f9;
+  --color-white: #ffffff;
+  --color-text-dark: #0f172a;
+  --color-text: #1e293b;
+  --color-red: #c62828;
+  --color-blue: #1565c0;
+  --color-btn-bg: #546e7a;
+  --color-btn-hover: #37474f;
+  --color-sheet-border: #cccccc;
+  --color-input-border: #cbd5e1;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--color-page-bg);
+  background-image: url("../images/background.gif");
+  background-repeat: repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.calendar-app {
+  width: 100%;
+  max-width: 560px;
+}
+
+.calendar-card {
+  background-color: var(--color-white);
+  border-radius: 14px;
+  padding: 28px 26px 24px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* Ô tờ lịch */
+.calendar-sheet {
+  border: 1px solid var(--color-sheet-border);
+  border-radius: 10px;
+  background-color: var(--color-white);
+  text-align: center;
+  padding: 24px 16px 26px;
+  font-family: Cambria, "Times New Roman", serif;
+}
+
+.calendar-year {
+  color: var(--color-red);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.calendar-month {
+  color: var(--color-blue);
+  font-size: 1.55rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.calendar-day {
+  color: var(--color-red);
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+
+.calendar-weekday {
+  color: var(--color-blue);
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+/* Lời chào theo buổi */
+.greeting-text {
+  text-align: center;
+  color: var(--color-red);
+  font-family: Cambria, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  margin: 22px 0;
+}
+
+/* Form nhập Ngày / Tháng / Năm */
+.date-form {
+  border: 2px solid var(--color-blue);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-field label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.form-field input {
+  width: 100%;
+  max-width: 96px;
+  height: 40px;
+  border: 1px solid var(--color-input-border);
+  border-radius: 6px;
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--color-text-dark);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.16);
+}
+
+.btn-print {
+  background-color: var(--color-btn-bg);
+  color: var(--color-white);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  min-height: 64px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-print:hover {
+  background-color: var(--color-btn-hover);
+  transform: translateY(-1px);
+}
+
+.btn-print:active {
+  transform: translateY(0);
+}
+
+.form-error {
+  margin-top: 12px;
+  min-height: 20px;
+  text-align: center;
+  color: var(--color-red);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+/* Responsive trên điện thoại */
+@media (max-width: 520px) {
+  .calendar-card {
+    padding: 20px 16px;
+  }
+
+  .calendar-day {
+    font-size: 3.3rem;
+  }
+
+  .date-form {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .btn-print {
+    grid-column: 1 / -1;
+    min-height: 44px;
+    width: 100%;
+  }
+
+  .btn-print br {
+    display: none;
+  }
+}
