@@ -1,0 +1,202 @@
+@charset "UTF-8";
+
+/* Bảng màu chuẩn hoá bằng CSS Variables */
+:root {
+  --color-page-bg: #111518;
+  --color-stage-bg: #1c2226;
+  --color-btn-bg: #232b30;
+  --color-btn-hover: #2f3a41;
+  --color-btn-border: #374151;
+  --color-btn-active: #0d6efd;
+  --color-btn-focus: #60a5fa;
+  --color-text: #e5e7eb;
+  --color-btn-text: #e2e8f0;
+  --color-white: #ffffff;
+  --color-gold-light: #fde047;
+  --color-gold: #facc15;
+  --color-gold-dark: #d97706;
+}
+
+/* Reset cơ bản */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--color-page-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.filter-app {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 26px;
+}
+
+/* Khung chứa ảnh và dòng chữ */
+.stage-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--color-stage-bg);
+  border-radius: 14px;
+  padding: 28px 28px 24px;
+  text-align: center;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.image-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  margin-bottom: 18px;
+}
+
+.image-stage img {
+  max-width: 240px;
+  max-height: 220px;
+  width: auto;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  transition: filter 0.3s ease, transform 0.35s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stage-caption {
+  font-family: Cambria, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 2rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, var(--color-gold-light), var(--color-gold-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thanh 13 nút hiệu ứng */
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  background-color: var(--color-btn-bg);
+  color: var(--color-btn-text);
+  border: 1px solid var(--color-btn-border);
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.filter-btn:hover {
+  background-color: var(--color-btn-hover);
+  border-color: var(--color-btn-focus);
+}
+
+.filter-btn.is-active {
+  background-color: var(--color-btn-active);
+  border-color: var(--color-btn-active);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+/* 13 hiệu ứng CSS3 Filter & Transform */
+.effect-gray {
+  filter: grayscale(1);
+}
+
+.effect-xray {
+  filter: grayscale(1) invert(1) contrast(1.2);
+}
+
+.effect-invert {
+  filter: invert(1);
+}
+
+.effect-fliph {
+  transform: scaleX(-1);
+}
+
+.effect-flipv {
+  transform: scaleY(-1);
+}
+
+.effect-glow {
+  filter: drop-shadow(0 0 14px var(--color-gold)) brightness(1.12);
+}
+
+.effect-shadow {
+  filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.85));
+}
+
+.effect-bold-shadow {
+  filter: drop-shadow(12px 12px 0 rgba(250, 204, 21, 0.85));
+}
+
+.effect-drop-shadow {
+  filter: drop-shadow(10px 10px 10px rgba(59, 130, 246, 0.75));
+}
+
+.effect-blur {
+  filter: blur(3px);
+}
+
+.effect-wave {
+  filter: url(#wave-filter);
+}
+
+.effect-mask {
+  filter: brightness(0) saturate(100%) invert(76%) sepia(54%) saturate(650%) hue-rotate(358deg) brightness(102%) contrast(98%);
+}
+
+.effect-alpha {
+  opacity: 0.4;
+}
+
+@media (max-width: 520px) {
+  .stage-card {
+    padding: 20px 16px;
+  }
+
+  .stage-caption {
+    font-size: 1.6rem;
+  }
+
+  .filter-btn {
+    padding: 8px 12px;
+    font-size: 0.88rem;
+  }
+}
