@@ -79,6 +79,14 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
+.article-figcaption {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  font-style: italic;
+  text-align: center;
+  color: var(--color-primary-green);
+}
+
 .article-text p {
   font-size: 1.06rem;
   text-align: justify;
