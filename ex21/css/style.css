@@ -40,7 +40,7 @@ textarea {
 /* Bố cục 4 vùng bằng CSS Grid */
 .page-layout {
   display: grid;
-  grid-template-columns: 200px 1fr 170px;
+  grid-template-columns: 200px 1fr 160px;
   grid-template-rows: auto 1fr;
   grid-template-areas:
     "banner banner banner"
