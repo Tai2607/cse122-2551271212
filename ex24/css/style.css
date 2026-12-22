@@ -247,3 +247,12 @@ body {
     display: none !important;
   }
 }
+
+/* Cuộn mượt cho liên kết neo và cải thiện độ sắc nét hiển thị chữ */
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+}
