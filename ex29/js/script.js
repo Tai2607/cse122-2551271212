@@ -1,3 +1,8 @@
+/**
+ * EX29 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const STUDENTS_BY_PAGE = {
   1: [
     { index: 1, id: "2251172001", name: "Nguyễn Văn An", className: "64KTPM1", score: "8.6", passed: true },
