@@ -1,3 +1,8 @@
+/**
+ * EX12 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const weekdayFormatter = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
 
 function formatVietnameseWeekday(dateObj) {
