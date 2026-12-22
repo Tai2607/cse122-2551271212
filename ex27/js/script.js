@@ -1,3 +1,8 @@
+/**
+ * EX27 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const dialogEl = document.getElementById("md");
 const mdTitle = document.getElementById("mdTitle");
 const mdBody = document.getElementById("mdBody");
