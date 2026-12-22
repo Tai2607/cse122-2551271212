@@ -21,6 +21,9 @@ Mọi bài tập đều tuân thủ:
 cse122-2551271212/
 ├── .gitignore
 ├── README.md
+├── screenshots/          # Ảnh chụp giao diện minh hoạ (ex12 – ex30)
+│   ├── ex12.png
+│   └── ... ex30.png
 ├── ex01/                 # Chương 1 — HTML5 Cơ Bản (ex01 – ex11)
 │   ├── index.html
 │   └── css/
@@ -42,7 +45,7 @@ cse122-2551271212/
 
 1. Clone hoặc tải repository về máy:
    ```bash
-   git clone https://github.com/<username>/cse122-2551271212.git
+   git clone https://github.com/Tai2607/cse122-2551271212.git
    cd cse122-2551271212
    ```
 2. Mở bất kỳ bài tập nào bằng cách:
@@ -98,14 +101,47 @@ cse122-2551271212/
 | 29 | `ex29/` | Bảng kết quả học tập & Phân trang | Bootstrap 6 `table-responsive`, `data-bs-theme="dark"`, `.badge.theme-*`, phân trang |
 | 30 | `ex30/` | Bảng điều khiển quản trị Admin Dashboard | Bootstrap 6 Sidebar (`bg-inverse`), 4 Stat Cards `progress-bar`, List Group |
 
-## 5. Minh hoạ & Kiểm thử
+## 5. Ảnh minh hoạ & Kiểm thử
 
 - **Responsive:** Kiểm thử hiển thị chuẩn trên cả Desktop (`≥ 1024px`), Tablet (`768px`) và Mobile (`375px`).
 - **Tương thích trình duyệt:** Chạy ổn định trên Chrome, Microsoft Edge, Firefox và Cốc Cốc.
 - **Kiểm tra chất lượng mã:** Không lỗi cú pháp JS (`node --check`), không liên kết ảnh/CSS/JS hỏng, bảng mã UTF-8 chuẩn cho tiếng Việt.
 
-## 6. Tác giả
+### Demo giao diện Chương 2 — JavaScript (`ex12` – `ex17`)
+| Bài 12 — In lịch | Bài 13 — Đồng hồ số | Bài 14 — 6 kỳ quan VN |
+| :---: | :---: | :---: |
+| ![Demo ex12](screenshots/ex12.png) | ![Demo ex13](screenshots/ex13.png) | ![Demo ex14](screenshots/ex14.png) |
+
+| Bài 15 — Máy tính | Bài 16 — To-do List | Bài 17 — Form Validation |
+| :---: | :---: | :---: |
+| ![Demo ex15](screenshots/ex15.png) | ![Demo ex16](screenshots/ex16.png) | ![Demo ex17](screenshots/ex17.png) |
+
+### Demo giao diện Chương 3 — CSS3 Nâng Cao (`ex18` – `ex24`)
+| Bài 18 — Bông điên điển | Bài 19 — Địa danh Mũi Né | Bài 20 — CSS3 & SVG Filter |
+| :---: | :---: | :---: |
+| ![Demo ex18](screenshots/ex18.png) | ![Demo ex19](screenshots/ex19.png) | ![Demo ex20](screenshots/ex20.png) |
+
+| Bài 21 — Bố cục 4 vùng | Bài 22 — Chế độ Sáng / Tối | Bài 23 — Hover Zoom |
+| :---: | :---: | :---: |
+| ![Demo ex21](screenshots/ex21.png) | ![Demo ex22](screenshots/ex22.png) | ![Demo ex23](screenshots/ex23.png) |
+
+| Bài 24 — Bảng giá 3 gói |
+| :---: |
+| ![Demo ex24](screenshots/ex24.png) |
+
+### Demo giao diện Chương 4 — Bootstrap 6 (`ex25` – `ex30`)
+| Bài 25 — CSE.TLU Travel | Bài 26 — Form đăng ký CLB | Bài 27 — Danh lam thắng cảnh |
+| :---: | :---: | :---: |
+| ![Demo ex25](screenshots/ex25.png) | ![Demo ex26](screenshots/ex26.png) | ![Demo ex27](screenshots/ex27.png) |
+
+| Bài 28 — Carousel & Tabs | Bài 29 — Bảng điểm & Phân trang | Bài 30 — Admin Dashboard |
+| :---: | :---: | :---: |
+| ![Demo ex28](screenshots/ex28.png) | ![Demo ex29](screenshots/ex29.png) | ![Demo ex30](screenshots/ex30.png) |
+
+## Tác giả
 
 - **Họ và tên:** Trần Anh Tài
 - **Mã sinh viên:** `2551271212`
-- **Học phần:** CSE122 — Lập trình Web (CSE.TLU)
+- **Email:** `trananhtai24092007@gmail.com`
+- **GitHub:** [https://github.com/Tai2607](https://github.com/Tai2607)
+- **Học phần:** CSE122 — Lập trình Web (Khoa CNTT — Trường Đại học Thủy lợi, CSE.TLU)
