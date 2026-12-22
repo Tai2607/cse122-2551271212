@@ -43,22 +43,26 @@ body {
 
 .article-header h1 {
   color: var(--color-primary-orange);
-  font-size: 2.5rem;
+  font-size: 30px;
   font-weight: 700;
-  line-height: 1.15;
+  line-height: 1.2;
   margin-bottom: 4px;
 }
 
+.article-header h1 span,
 .article-subtitle {
+  display: block;
   color: var(--color-primary-orange);
-  font-size: 1.2rem;
+  font-size: 0.6em;
+  font-weight: 400;
+  margin-top: 4px;
 }
 
-/* Bố cục chữ + ảnh nổi bên phải */
+/* Bố cục chữ + ảnh nổi bên phải (tỉ lệ 2fr : 1fr) */
 .article-content {
   display: grid;
-  grid-template-columns: 1fr 280px;
-  gap: 28px;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
   align-items: start;
   margin-bottom: 30px;
 }
@@ -75,7 +79,7 @@ body {
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 10px;
+  border-radius: 8px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
@@ -98,10 +102,10 @@ body {
 }
 
 /* Drop cap màu cam cho chữ cái đầu */
-.lead-paragraph::first-letter {
+.article-text p:first-of-type::first-letter {
   float: left;
   color: var(--color-primary-orange);
-  font-size: 3.6rem;
+  font-size: 3rem;
   font-weight: 700;
   line-height: 0.85;
   padding-right: 10px;
