@@ -66,21 +66,21 @@ textarea {
 
 .calendar-year {
   color: var(--color-red);
-  font-size: 1.25rem;
+  font-size: 14px;
   font-weight: 500;
   margin-bottom: 4px;
 }
 
 .calendar-month {
   color: var(--color-blue);
-  font-size: 1.55rem;
+  font-size: 18px;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
 .calendar-day {
   color: var(--color-red);
-  font-size: 4rem;
+  font-size: 52px;
   font-weight: 700;
   line-height: 1.05;
   margin-bottom: 8px;
@@ -88,7 +88,7 @@ textarea {
 
 .calendar-weekday {
   color: var(--color-blue);
-  font-size: 1.45rem;
+  font-size: 18px;
   font-weight: 600;
 }
 
