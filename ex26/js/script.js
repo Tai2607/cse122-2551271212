@@ -1,3 +1,8 @@
+/**
+ * EX26 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const frmClb = document.getElementById("frmClb");
 const ketQua = document.getElementById("ketQua");
 
