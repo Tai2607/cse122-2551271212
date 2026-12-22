@@ -1,3 +1,8 @@
+/**
+ * EX30 — Interactive script (CSE122 Web Programming)
+ */
+"use strict";
+
 const adminMenu = document.getElementById("admin-menu");
 const dashboardHeading = document.getElementById("dashboard-heading");
 const btnAddTask = document.getElementById("btn-add-task");
