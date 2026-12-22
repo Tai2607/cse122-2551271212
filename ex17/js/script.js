@@ -32,6 +32,9 @@ function validateFullname() {
   if (!value) {
     return setFieldState("group-fullname", "feedback-fullname", false, "Họ và tên không được để trống");
   }
+  if (value.length < 2) {
+    return setFieldState("group-fullname", "feedback-fullname", false, "Họ và tên phải có ít nhất 2 ký tự");
+  }
   return setFieldState("group-fullname", "feedback-fullname", true, "Hợp lệ");
 }
 
