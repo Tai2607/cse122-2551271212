@@ -177,8 +177,8 @@ body {
   background-color: var(--color-primary-dark);
 }
 
-/* Responsive trên tablet & điện thoại */
-@media (max-width: 860px) {
+/* Responsive trên tablet & điện thoại (<= 768px) */
+@media (max-width: 768px) {
   .pricing-grid {
     grid-template-columns: 1fr;
     max-width: 420px;
