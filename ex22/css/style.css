@@ -2,11 +2,11 @@
 
 /* Khai báo biến màu cho chế độ Sáng (mặc định) */
 :root {
-  --nen: #f8fafc;
+  --nen: #ffffff;
   --chu: #0f172a;
   --chu-phu: #475569;
-  --the: #ffffff;
-  --vien: #cbd5e1;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
   --nhan: #2563eb;
   --nut-nen: #2563eb;
   --ma-nen: rgba(37, 99, 235, 0.08);
@@ -64,12 +64,12 @@ body {
   transition: color 0.35s ease;
 }
 
-/* Nút gạt Toggle Switch */
+/* Nút gạt Toggle Switch (64px x 32px) */
 .theme-switch {
   position: relative;
   display: inline-block;
   width: 64px;
-  height: 34px;
+  height: 32px;
   flex-shrink: 0;
   cursor: pointer;
 }
@@ -91,8 +91,8 @@ body {
 .switch-slider::before {
   content: "";
   position: absolute;
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   left: 4px;
   top: 4px;
   background-color: #ffffff;
@@ -106,7 +106,7 @@ body {
 }
 
 .theme-switch input:checked + .switch-slider::before {
-  transform: translateX(30px);
+  transform: translateX(32px);
 }
 
 .theme-switch input:focus-visible + .switch-slider {
@@ -124,7 +124,7 @@ body {
 .info-card {
   background-color: var(--the);
   border: 1px solid var(--vien);
-  border-radius: 12px;
+  border-radius: 10px;
   padding: 22px 24px;
   transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
 }
