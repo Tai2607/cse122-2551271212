@@ -17,16 +17,16 @@
     <nav class="left-sidebar" aria-label="Danh mục chuyên đề">
       <ul class="sidebar-menu" id="sidebar-menu">
         <li>
-          <button type="button" class="menu-item is-active" data-topic="html">Ngôn ngữ HTML</button>
+          <button type="button" class="menu-item is-active" data-topic="html" aria-pressed="true">Ngôn ngữ HTML</button>
         </li>
         <li>
-          <button type="button" class="menu-item" data-topic="js">Ngôn ngữ JavaScript</button>
+          <button type="button" class="menu-item" data-topic="js" aria-pressed="false">Ngôn ngữ JavaScript</button>
         </li>
         <li>
-          <button type="button" class="menu-item" data-topic="objects">Các đối tượng trong JavaScript</button>
+          <button type="button" class="menu-item" data-topic="objects" aria-pressed="false">Các đối tượng trong JavaScript</button>
         </li>
         <li>
-          <button type="button" class="menu-item" data-topic="css">CSS và bố cục hiện đại</button>
+          <button type="button" class="menu-item" data-topic="css" aria-pressed="false">CSS và bố cục hiện đại</button>
         </li>
       </ul>
     </nav>
@@ -36,9 +36,9 @@
 
       <nav class="sub-menu-box" aria-label="Bài tập con">
         <ul class="sub-menu-list" id="sub-menu-list">
-          <li><button type="button" class="sub-link is-active" data-sub="0">Đảo chuỗi</button></li>
-          <li><button type="button" class="sub-link" data-sub="1">Phân tích chuỗi</button></li>
-          <li><button type="button" class="sub-link" data-sub="2">Tìm và thay thế</button></li>
+          <li><button type="button" class="sub-link is-active" data-sub="0" aria-pressed="true">Đảo chuỗi</button></li>
+          <li><button type="button" class="sub-link" data-sub="1" aria-pressed="false">Phân tích chuỗi</button></li>
+          <li><button type="button" class="sub-link" data-sub="2" aria-pressed="false">Tìm và thay thế</button></li>
         </ul>
       </nav>
 
@@ -65,6 +65,6 @@
     <p class="noscript-notice">Vui lòng bật JavaScript trên trình duyệt để sử dụng đầy đủ tính năng của trang này.</p>
   </noscript>
 
-  <script src="js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
