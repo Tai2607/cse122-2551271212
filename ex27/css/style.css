@@ -7,6 +7,7 @@
 
 body {
   font-family: var(--font-sans);
+  overflow-wrap: break-word;
 }
 
 .spot-card {
@@ -35,17 +36,8 @@ body {
   }
 }
 
-/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
-body {
-  overflow-wrap: break-word;
-}
-
 @media (max-width: 480px) {
-  button,
-  a.btn,
-  a.plan-btn,
-  .nav-link,
-  .page-link {
+  button {
     min-height: 44px;
   }
 }
@@ -58,10 +50,7 @@ body {
     padding: 0 !important;
   }
 
-  button,
-  nav,
-  .lightbox,
-  .filter-toolbar {
+  button {
     display: none !important;
   }
 }
