@@ -23,6 +23,7 @@ body {
   color: var(--color-text-dark);
   min-height: 100vh;
   padding: 40px 20px 56px;
+  overflow-wrap: break-word;
 }
 
 .gallery-page {
@@ -87,18 +88,19 @@ body {
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
 
-/* Hiệu ứng khi rê chuột */
-.hover-card:hover img {
+/* Hiệu ứng khi rê chuột hoặc focus bằng bàn phím */
+.hover-card:hover img,
+.hover-card:focus-visible img {
   transform: scale(1.12);
 }
 
 .hover-card:hover .hover-overlay,
-.hover-card:focus-within .hover-overlay {
+.hover-card:focus-visible .hover-overlay {
   opacity: 1;
   transform: translateY(0);
 }
 
-.hover-card:focus-within {
+.hover-card:focus-visible {
   outline: 3px solid var(--color-text-dark);
   outline-offset: 3px;
 }
@@ -137,18 +139,12 @@ body {
   }
 }
 
-/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
-body {
-  overflow-wrap: break-word;
-}
-
-@media (max-width: 480px) {
-  button,
-  a.btn,
-  a.plan-btn,
-  .nav-link,
-  .page-link {
-    min-height: 44px;
+/* Chế độ tối tự động theo hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-text-dark: #f8fafc;
+    --color-text-muted: #94a3b8;
   }
 }
 
@@ -159,16 +155,9 @@ body {
     color: #000000 !important;
     padding: 0 !important;
   }
-
-  button,
-  nav,
-  .lightbox,
-  .filter-toolbar {
-    display: none !important;
-  }
 }
 
-/* Cuộn mượt cho liên kết neo và cải thiện độ sắc nét hiển thị chữ */
+/* Cuộn mượt và đảm bảo ảnh đáp ứng khung chứa */
 html {
   scroll-behavior: smooth;
 }
