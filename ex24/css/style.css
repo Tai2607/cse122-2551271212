@@ -30,6 +30,7 @@ body {
   color: var(--color-text);
   min-height: 100vh;
   padding: 48px 20px 64px;
+  overflow-wrap: break-word;
 }
 
 .pricing-page {
@@ -217,17 +218,24 @@ body {
   }
 }
 
-/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
-body {
-  overflow-wrap: break-word;
+/* Chế độ tối tự động theo hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-white: #1e293b;
+    --color-text-dark: #f8fafc;
+    --color-text: #e2e8f0;
+    --color-text-feature: #cbd5e1;
+    --color-text-muted: #94a3b8;
+    --color-badge-bg: rgba(79, 70, 229, 0.25);
+    --color-primary-dark: #a5b4fc;
+    --color-btn-bg: #334155;
+    --color-border: #334155;
+  }
 }
 
 @media (max-width: 480px) {
-  button,
-  a.btn,
-  a.plan-btn,
-  .nav-link,
-  .page-link {
+  a.plan-btn {
     min-height: 44px;
   }
 }
@@ -239,20 +247,8 @@ body {
     color: #000000 !important;
     padding: 0 !important;
   }
-
-  button,
-  nav,
-  .lightbox,
-  .filter-toolbar {
-    display: none !important;
-  }
 }
 
-/* Cuộn mượt cho liên kết neo và cải thiện độ sắc nét hiển thị chữ */
 html {
   scroll-behavior: smooth;
-}
-
-img {
-  max-width: 100%;
 }
