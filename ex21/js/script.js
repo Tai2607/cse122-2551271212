@@ -129,7 +129,7 @@ const exerciseBox = document.getElementById("exercise-box");
 
 let currentTopic = "html";
 
-function renderExercise(topicKey, subIndex) {
+const renderExercise = (topicKey, subIndex) => {
   const topic = TOPICS[topicKey];
   const item = topic.items[subIndex] || topic.items[0];
 
@@ -149,9 +149,9 @@ function renderExercise(topicKey, subIndex) {
 
   exerciseBox.appendChild(promptEl);
   exerciseBox.appendChild(previewEl);
-}
+};
 
-function renderTopic(topicKey) {
+const renderTopic = (topicKey) => {
   currentTopic = topicKey;
   const topic = TOPICS[topicKey];
   contentHeading.textContent = topic.heading;
@@ -163,20 +163,25 @@ function renderTopic(topicKey) {
     btn.type = "button";
     btn.className = `sub-link${index === 0 ? " is-active" : ""}`;
     btn.dataset.sub = String(index);
+    btn.setAttribute("aria-pressed", String(index === 0));
     btn.textContent = item.label;
     li.appendChild(btn);
     subMenuList.appendChild(li);
   });
 
   renderExercise(topicKey, 0);
-}
+};
 
 sidebarMenu.addEventListener("click", (event) => {
   const btn = event.target.closest(".menu-item");
   if (!btn) return;
 
-  sidebarMenu.querySelectorAll(".menu-item").forEach((el) => el.classList.remove("is-active"));
+  sidebarMenu.querySelectorAll(".menu-item").forEach((el) => {
+    el.classList.remove("is-active");
+    el.setAttribute("aria-pressed", "false");
+  });
   btn.classList.add("is-active");
+  btn.setAttribute("aria-pressed", "true");
   renderTopic(btn.dataset.topic);
 });
 
@@ -184,7 +189,11 @@ subMenuList.addEventListener("click", (event) => {
   const btn = event.target.closest(".sub-link");
   if (!btn) return;
 
-  subMenuList.querySelectorAll(".sub-link").forEach((el) => el.classList.remove("is-active"));
+  subMenuList.querySelectorAll(".sub-link").forEach((el) => {
+    el.classList.remove("is-active");
+    el.setAttribute("aria-pressed", "false");
+  });
   btn.classList.add("is-active");
+  btn.setAttribute("aria-pressed", "true");
   renderExercise(currentTopic, Number(btn.dataset.sub));
 });
