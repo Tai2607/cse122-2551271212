@@ -35,13 +35,26 @@ const pageNext = document.getElementById("page-next");
 
 let currentPage = 1;
 
-function createCell(text) {
+const createCell = (text) => {
   const td = document.createElement("td");
   td.textContent = String(text);
   return td;
-}
+};
 
-function renderPage(page) {
+const syncNavState = (itemEl, isDisabled) => {
+  itemEl.classList.toggle("disabled", isDisabled);
+  const link = itemEl.querySelector(".page-link");
+  if (!link) return;
+  if (isDisabled) {
+    link.setAttribute("aria-disabled", "true");
+    link.setAttribute("tabindex", "-1");
+  } else {
+    link.removeAttribute("aria-disabled");
+    link.removeAttribute("tabindex");
+  }
+};
+
+const renderPage = (page) => {
   currentPage = page;
   const rows = STUDENTS_BY_PAGE[page] || [];
 
@@ -76,9 +89,9 @@ function renderPage(page) {
     }
   });
 
-  pagePrev.classList.toggle("disabled", page <= 1);
-  pageNext.classList.toggle("disabled", page >= TOTAL_PAGES);
-}
+  syncNavState(pagePrev, page <= 1);
+  syncNavState(pageNext, page >= TOTAL_PAGES);
+};
 
 if (pagination && tableBody) {
   pagination.addEventListener("click", (event) => {
