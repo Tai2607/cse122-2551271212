@@ -30,4 +30,10 @@ if (frmClb && ketQua) {
     ketQua.textContent = "";
     ketQua.classList.add("d-none");
   });
+
+  frmClb.addEventListener("input", () => {
+    if (!ketQua.classList.contains("d-none")) {
+      ketQua.classList.add("d-none");
+    }
+  });
 }
