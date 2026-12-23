@@ -28,12 +28,10 @@ body {
   background-color: var(--color-white);
   color: var(--color-text);
   min-height: 100vh;
+  overflow-wrap: break-word;
 }
 
-button,
-input,
-select,
-textarea {
+button {
   font-family: inherit;
 }
 
@@ -299,17 +297,27 @@ textarea {
   }
 }
 
-/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
-body {
-  overflow-wrap: break-word;
+/* Chế độ tối tự động theo hệ điều hành */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-white: #1e293b;
+    --color-ads-bg: #0f172a;
+    --color-border-light: #334155;
+    --color-border-card: #334155;
+    --color-border-box: #475569;
+    --color-text-dark: #f8fafc;
+    --color-text: #e2e8f0;
+  }
+
+  .sub-menu-box,
+  .sub-link,
+  .sub-menu-list li::before {
+    color: #1f2937;
+  }
 }
 
 @media (max-width: 480px) {
-  button,
-  a.btn,
-  a.plan-btn,
-  .nav-link,
-  .page-link {
+  button {
     min-height: 44px;
   }
 }
@@ -322,10 +330,8 @@ body {
     padding: 0 !important;
   }
 
-  button,
   nav,
-  .lightbox,
-  .filter-toolbar {
+  .right-ads {
     display: none !important;
   }
 }
