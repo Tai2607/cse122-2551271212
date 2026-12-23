@@ -9,6 +9,7 @@
 
 body {
   font-family: var(--font-sans);
+  overflow-wrap: break-word;
 }
 
 .sidebar {
@@ -59,17 +60,9 @@ body {
   }
 }
 
-/* Chống tràn chữ dài trên màn hình nhỏ và tối ưu vùng chạm di động */
-body {
-  overflow-wrap: break-word;
-}
-
 @media (max-width: 480px) {
   button,
-  a.btn,
-  a.plan-btn,
-  .nav-link,
-  .page-link {
+  .nav-link {
     min-height: 44px;
   }
 }
@@ -83,9 +76,7 @@ body {
   }
 
   button,
-  nav,
-  .lightbox,
-  .filter-toolbar {
+  nav {
     display: none !important;
   }
 }
